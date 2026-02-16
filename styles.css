@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&display=swap');
+
+/* Header Branding */
+a[href="/"].select-none {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+/* Add "rem" text next to the logo icon */
+a[href="/"].select-none::after {
+    content: "rem";
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 1.75rem;
+    color: #1A1A1A;
+    letter-spacing: -0.01em;
+    line-height: 1;
+    margin-top: -2px;
+    /* Fine-tune vertical alignment for the serif font */
+}
+
+/* Dark mode adjustment */
+.dark a[href="/"].select-none::after {
+    color: #FFFFFF;
+}
+
+/* Ensure logo images maintain proportions */
+a[href="/"].select-none img {
+    height: 28px !important;
+    width: auto;
+}
+
+/* Dark mode accent colors */
+.dark {
+    --primary: #FF7F50;
+    --primary-light: #FF9E7D;
+}
+
+/* Apply orange to primary text elements in dark mode */
+.dark .text-primary,
+.dark a:hover,
+.dark .sidebar-item-active,
+.dark .sidebar-item-active i {
+    color: var(--primary) !important;
+}
+
+/* Icons and SVG colors inside primary containers */
+.dark .text-primary svg,
+.dark i.text-primary,
+.dark .sidebar-item-active svg {
+    fill: var(--primary) !important;
+    color: var(--primary) !important;
+}
+
+/* Background accents (like active tabs or buttons) */
+.dark .bg-primary,
+.dark button[class*="primary"],
+.dark a[class*="primary-button"],
+.dark a[href*="rem.money"][class*="button"] {
+    background-color: var(--primary) !important;
+    color: #FFFFFF !important;
+}
+
+.dark .border-primary {
+    border-color: var(--primary) !important;
+}
+
+/* Cards and other interactive elements hover state */
+.dark .card:hover {
+    border-color: var(--primary) !important;
+}

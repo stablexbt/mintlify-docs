@@ -1,33 +1,28 @@
 ---
 title: 'Introduction'
-description: 'Example section for showcasing API endpoints'
+description: 'Integrate Rem into your stablecoin workflows'
 ---
-
-<Note>
-  If you're not looking to build API reference documentation, you can delete
-  this section by removing the api-reference folder.
-</Note>
 
 ## Welcome
 
-There are two ways to build API documentation: [OpenAPI](https://mintlify.com/docs/api-playground/openapi/setup) and [MDX components](https://mintlify.com/docs/api-playground/mdx/configuration). For the starter kit, we are using the following OpenAPI specification.
+Rem provides a suite of APIs to programmatically interact with our stablecoin clearing house. You can perform minting, redemption, and query market data across Arc and Tempo chains.
 
 <Card
-  title="Plant Store Endpoints"
-  icon="leaf"
-  href="https://github.com/mintlify/starter/blob/main/api-reference/openapi.json"
+  title="Rem API Reference"
+  icon="terminal"
+  href="https://github.com/stablexbt/rem-docs/blob/main/api-reference/openapi.json"
 >
   View the OpenAPI specification file
 </Card>
 
 ## Authentication
 
-All API endpoints are authenticated using Bearer tokens and picked up from the specification file.
+All API endpoints are authenticated using **API Keys** or **Wallet-Signed Messages**.
 
 ```json
 "security": [
   {
-    "bearerAuth": []
+    "apiKeyAuth": []
   }
 ]
 ```
