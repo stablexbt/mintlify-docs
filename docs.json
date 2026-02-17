@@ -16,33 +16,21 @@
           {
             "group": "Getting started",
             "pages": [
-              "index",
-              "quickstart",
-              "development"
+              "start/rem",
+              "start/quickstart",
+              "start/setup"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Clearing House",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              "start/rem"
             ]
           },
           {
             "group": "Writing content",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
-            ]
-          },
-          {
-            "group": "AI tools",
-            "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "start/rem"
             ]
           }
         ]
@@ -71,13 +59,13 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
+          "anchor": "Website",
+          "href": "https://rem.money",
           "icon": "book-open-cover"
         },
         {
           "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
+          "href": "https://rem.money/blog",
           "icon": "newspaper"
         }
       ]
